@@ -2,6 +2,9 @@ import React, {useRef} from "react";
 import Hero from "./components/Hero";
 import Layout from "./components/common/Layout";
 import { TracingBeam } from "./components/ui/tracing-beam";
+import AboutMe from "./components/About";
+import { Vortex } from './components/ui/vortex';
+import Projects from "./components/Projects";
 
 export default function App() {
 
@@ -15,13 +18,23 @@ export default function App() {
   };
   
   return(
-    <>
-      <Layout onScroll={handleScroll} refs={{ homeRef, aboutRef, projectsRef, contactRef}}>
-          <div ref={homeRef}><Hero /></div>
-          <div ref={aboutRef}></div>
-          <div ref={projectsRef}></div>
-          <div ref={contactRef}></div>
-      </Layout>
-    </>
+    <div className="relative overflow-hidden">
+      <Vortex backgroundColor="black" containerClassName="fixed inset-0 z-[-10]">
+        <div className="absolute inset-0 bg-black opacity-50"></div>
+      </Vortex>
+
+      <div className="relative z-10 text-white">
+        <Layout onScroll={handleScroll} refs={{ homeRef, aboutRef, projectsRef, contactRef}}>
+
+          <main className="min-h-screen">
+            <div ref={homeRef}><Hero /></div>
+            <div ref={aboutRef}><AboutMe /></div>
+            <div ref={projectsRef}><Projects /></div>
+            <div ref={contactRef}></div>
+          </main>
+
+        </Layout>
+      </div>
+    </div>
   )
 }

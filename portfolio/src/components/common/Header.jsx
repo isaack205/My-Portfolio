@@ -10,16 +10,16 @@ export default function Header({ onScroll, refs}) {
             <img src={profileImage} alt="Logo" className="h-7 rounded-full cursor-pointer hover:shadow-lg hover:shadow-purple-600 lg:h-15" onClick={() => onScroll(refs.homeRef)}/>
             <nav className="flex-grow flex justify-center">
                 <ul>
-                    <Button className={`bg-no bg-clip-text text-transparent bg-gradient-to-l from-purple-500 via-violet-500 to-pink-500 cursor-pointer text-sm md:text-2xl lg:text-2xl shadow-none font-bold hover:bg-gradient-to-r hover:underline shadow-lg hover:shadow-purple-600`}>
+                    <Button className={`bg-no bg-clip-text text-transparent bg-gradient-to-l from-purple-500 via-violet-500 to-pink-500 cursor-pointer text-sm md:text-2xl lg:text-2xl shadow-none font-bold hover:bg-gradient-to-r hover:underline hover:shadow-lg duration-300 transition-all easeinout hover:shadow-purple-600`}>
                         <li onClick={() => onScroll(refs.homeRef)}>Home</li>
                     </Button>
-                    <Button className={`bg-no bg-clip-text text-transparent bg-gradient-to-l from-purple-500 via-violet-500 to-pink-500 cursor-pointer text-sm md:text-2xl lg:text-2xl shadow-none font-bold hover:bg-gradient-to-r hover:underline shadow-lg hover:shadow-purple-600`}>
+                    <Button className={`bg-no bg-clip-text text-transparent bg-gradient-to-l from-purple-500 via-violet-500 to-pink-500 cursor-pointer text-sm md:text-2xl lg:text-2xl shadow-none font-bold hover:bg-gradient-to-r hover:underline hover:shadow-lg duration-300 transition-all easeinout hover:shadow-purple-600`}>
                         <li onClick={() => onScroll(refs.aboutRef)}>About</li>
                     </Button>
-                    <Button className={`bg-no bg-clip-text text-transparent bg-gradient-to-l from-purple-500 via-violet-500 to-pink-500 cursor-pointer text-sm md:text-2xl lg:text-2xl shadow-none font-bold hover:bg-gradient-to-r hover:underline shadow-lg hover:shadow-purple-600`}>
+                    <Button className={`bg-no bg-clip-text text-transparent bg-gradient-to-l from-purple-500 via-violet-500 to-pink-500 cursor-pointer text-sm md:text-2xl lg:text-2xl shadow-none font-bold hover:bg-gradient-to-r hover:underline hover:shadow-lg duration-300 transition-all easeinout hover:shadow-purple-600`}>
                         <li onClick={() => onScroll(refs.projectsRef)}>Projects</li>
                     </Button>
-                    <Button className={`bg-no bg-clip-text text-transparent bg-gradient-to-l from-purple-500 via-violet-500 to-pink-500 cursor-pointer text-sm md:text-2xl lg:text-2xl shadow-none font-bold hover:bg-gradient-to-r hover:underline shadow-lg hover:shadow-purple-600`}>
+                    <Button className={`bg-no bg-clip-text text-transparent bg-gradient-to-l from-purple-500 via-violet-500 to-pink-500 cursor-pointer text-sm md:text-2xl lg:text-2xl shadow-none font-bold hover:bg-gradient-to-r hover:underline hover:shadow-lg duration-300 transition-all easeinout hover:shadow-purple-600`}>
                         <li onClick={() => onScroll(refs.contactRef)}>Contact</li>
                     </Button>
                 </ul>

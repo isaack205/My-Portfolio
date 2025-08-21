@@ -92,7 +92,7 @@ export default function Hero() {
     ];
 
     return(
-        <div className="pt-20 flex flex-col md:flex-col lg:flex-row">
+        <div className="pt-30 flex flex-col md:flex-col lg:flex-row">
             <div className="container flex flex-col items-center justify-center lg:w-1/2 p-5 lg:p-20">
                 <div className="text-3xl font-bold lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500 mb-5"><span>Hello I'm</span> </div>
                 <div className="mb-15">
