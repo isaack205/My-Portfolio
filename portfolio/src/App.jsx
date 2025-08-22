@@ -5,6 +5,9 @@ import { TracingBeam } from "./components/ui/tracing-beam";
 import AboutMe from "./components/About";
 import { Vortex } from './components/ui/vortex';
 import Projects from "./components/Projects";
+import Skills from "./components/Skills";
+import Experience from "./components/Experience";
+import Education from "./components/Education";
 
 export default function App() {
 
@@ -30,6 +33,9 @@ export default function App() {
             <div ref={homeRef}><Hero /></div>
             <div ref={aboutRef}><AboutMe /></div>
             <div ref={projectsRef}><Projects /></div>
+            <Skills />
+            <Experience />
+            <Education />
             <div ref={contactRef}></div>
           </main>
 
