@@ -5,7 +5,7 @@ export const ProjectData = [
     {
         id: 1,
         title: "E-commerce website",
-        description: "A simple website for selling goods and services",
+        description: "A simple website for selling goods and services online",
         imageUrl: e_commerce,
         liveUrl: "https://e-commerce-plp-final-project.vercel.app",
         githubUrl: "https://github.com/isaack205/E-Commerce_PLP_Final_project.git"
