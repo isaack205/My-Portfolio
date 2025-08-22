@@ -16,6 +16,6 @@ export const ProjectData = [
         description: "A simple app for a retailer that speeds up payment procedures",
         imageUrl: prompter,
         liveUrl: "https://retail-shop-chi.vercel.app/stk-push",
-        githubUrl: "https://github.com"
+        githubUrl: "https://github.com/isaack205/Retail-shop"
     }
 ];

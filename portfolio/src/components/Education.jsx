@@ -6,8 +6,13 @@ import Chuka from '../assets/Chuka.png'
 import Chuka2 from '../assets/Chuka2.png'
 import { Button } from "./ui/button";
 import { DownloadIcon, ViewIcon } from "lucide-react";
+import { toast } from "sonner";
 
 export default function Education() {
+
+    const handleClick = () => {
+        toast.info('Not yet available !')
+    }
 
     const data = [
         {
@@ -60,7 +65,7 @@ export default function Education() {
                     />
                 </div>
                 <div className="mt-8">
-                    <Button className="flex items-center gap-2 text-xs text-white md:text-sm dark:text-neutral-300 justify-center rounded-xl p-1 hover:-translate-y-3 hover:-translate-x-3 shadow-lg hover:shadow-purple-900 transition-all duration-500 easeinout bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500 text-black font-bold">
+                    <Button onClick={handleClick} className="flex items-center gap-2 text-xs text-white md:text-sm dark:text-neutral-300 justify-center rounded-xl p-1 hover:-translate-y-3 shadow-lg hover:shadow-purple-900 transition-all duration-500 easeinout bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500 text-black font-bold">
                         <ViewIcon />
                         View my cv?
                     </Button>

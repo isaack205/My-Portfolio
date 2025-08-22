@@ -26,7 +26,7 @@ export const Timeline = ({
 
   return (
     <div
-      className="w-full backdrop-blur-3xl m-5 rounded-xl border dark:bg-neutral-950 font-sans md:px-10"
+      className="w-full backdrop-blur-3xl m-5 rounded-xl border border-purple-500 dark:bg-neutral-950 font-sans md:px-10"
       ref={containerRef}>
       <div className="max-w-7xl mx-auto pt-25 px-4 md:px-8 lg:px-10">
         <h2 className="text-lg md:text-4xl mb-4 text-center text-5xl bg-clip-text text-transparent bg-gradient-to-br from-purple-500 via-violet-500 to-pink-500 font-bold mb-10 dark:text-white max-w-4xl">

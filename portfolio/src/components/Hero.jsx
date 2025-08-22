@@ -7,7 +7,7 @@ import { Button } from "./ui/button";
 import { FolderClosedIcon, BriefcaseBusinessIcon } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
-export default function Hero() {
+export default function Hero({ onScroll, refs }) {
 
     const words = ['Isaac', 'Kahura', 'Karanja'];
     const words2 = [
@@ -101,11 +101,11 @@ export default function Hero() {
                 </div>
                 <TypewriterEffect words={words2} className="backdrop-blur-xl rounded-xl"/>
                 <div className="mt-10 flex gap-5">
-                    <div className="hover:border border-purple-400 rounded-xl p-1">
-                        <Button className="w-35 rounded-lg bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500 hover:bg-gradient-to-l text-black font-bold lg:text-lg cursor-pointer"><FolderClosedIcon />My Projects</Button>
+                    <div className="hover:border transition-all duration-300 easeinout border-purple-400 rounded-xl p-1">
+                        <Button onClick={() => onScroll(refs.projectsRef)} className="w-35 rounded-lg bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500 hover:bg-gradient-to-l text-black font-bold lg:text-lg cursor-pointer"><FolderClosedIcon />My Projects</Button>
                     </div>
-                    <div className="hover:border border-purple-400 rounded-xl p-1">
-                        <Button className="w-35 rounded-lg bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500 hover:bg-gradient-to-l text-black font-bold lg:text-lg cursor-pointer"><BriefcaseBusinessIcon />Hire me</Button>
+                    <div className="hover:border transition-all duration-300 easeinout border-purple-400 rounded-xl p-1">
+                        <Button onClick={() => onScroll(refs.contactRef)} className="w-35 rounded-lg bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500 hover:bg-gradient-to-l text-black font-bold lg:text-lg cursor-pointer"><BriefcaseBusinessIcon />Hire me</Button>
                     </div>
                 </div>
                 <div className="flex gap-4 mt-5 items-center">
