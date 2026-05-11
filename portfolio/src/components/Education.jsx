@@ -42,7 +42,7 @@ export default function Education() {
         ),
         },
         {
-        title: "Sept 2025 - 'Till date'",
+        title: "Sept 2024 - 'Till date'",
         content: (
             <div>
                 <p className="mb-8 text-xs md:text-sm text-purple-700 font-bold">
