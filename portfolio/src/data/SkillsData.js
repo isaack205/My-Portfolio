@@ -1,5 +1,5 @@
 import { FaReact, FaNodeJs, FaHtml5, FaCss3, FaJs, FaGithub } from 'react-icons/fa';
-import { SiTailwindcss } from 'react-icons/si';
+import { SiTailwindcss, SiMongodb, SiExpress, SiMysql} from 'react-icons/si';
 
 export const skillsData = [
   { name: 'React', icon: FaReact },
@@ -9,4 +9,7 @@ export const skillsData = [
   { name: 'CSS3', icon: FaCss3 },
   { name: 'Tailwind CSS', icon: SiTailwindcss },
   { name: 'GitHub', icon: FaGithub },
+  { name: 'mongodb', icon: SiMongodb },
+  { name: 'express', icon: SiExpress },
+  { name: 'mysql', icon: SiMysql}
 ];

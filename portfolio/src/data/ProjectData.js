@@ -1,5 +1,6 @@
 import prompter from '../assets/Prompter.png'
 import e_commerce from '../assets/UrbanSpree.png'
+import campus_hub from '../assets/campus-hub.png'
 
 export const ProjectData = [
     {
@@ -17,5 +18,13 @@ export const ProjectData = [
         imageUrl: prompter,
         liveUrl: "https://retail-shop-chi.vercel.app/stk-push",
         githubUrl: "https://github.com/isaack205/Retail-shop"
+    },
+    {
+        id: 3,
+        title: "Campus Hub APp",
+        description: "An app for university students to track assignments, CATs and classes.",
+        imageUrl: campus_hub,
+        liveUrl: "https://campus-hub-app.onrender.com",
+        githubUrl: "https://github.com/isaack205/University-app"
     }
 ];
